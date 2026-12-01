@@ -159,7 +159,7 @@
     }
   </style>
 </head>
-<body class="bg-navy text-slate-100 select-none">
+<body class="bg-navy text-slate-100">
   <header class="fixed top-0 left-0 right-0 h-16 bg-slate-950/90 backdrop-blur-md border-b border-slate-800 z-40 px-4 md:px-8 flex items-center justify-between">
     <div class="absolute top-0 left-0 h-1 bg-slate-800 w-full">
       <div id="progress-bar" class="h-full bg-gradient-to-r from-cobalt via-amberAccent to-emerald-500 transition-all duration-300" style="width: 10%;"></div>
@@ -180,20 +180,18 @@
   </header>
 
   <!-- CONTENEDOR PRINCIPAL DE DIAPOSITIVAS -->
- <main id="slides-wrapper" class="relative w-full h-full">
+  <main id="slides-wrapper" class="relative w-full h-full">
 
     <!-- ===================================================================== -->
     <!-- DIAPOSITIVA 1: PORTADA                                                -->
     <!-- ===================================================================== -->
-     
-	<section class="slide active flex flex-col justify-center px-6 md:px-14 lg:px-20 bg-gradient-to-br from-navy via-slate-900 to-slate-950" data-slide="1" data-block="Portada · Equipo Expositor" data-minutes="18">
+    <section class="slide active flex flex-col justify-center px-6 md:px-14 lg:px-20 bg-gradient-to-br from-navy via-slate-900 to-slate-950" data-slide="1" data-block="Portada · Equipo Expositor" data-minutes="18">
       <div class="logo-container w-full flex justify-center mb-10">
         <img src="images/logo-itse.png" alt="University Logo" class="cover-logo">
       </div>
-	  <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <!-- Columna Izquierda: Título y Objetivo -->
-        
-		<div class="lg:col-span-7 space-y-5">
+        <div class="lg:col-span-7 space-y-5">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amberAccent/15 border border-amberAccent/40 text-amber-300 text-xs font-semibold tracking-wide uppercase">
             <i class="fa-solid fa-landmark"></i>
             <span>Periodo: 1989 – 1990s · Geografía e Historia de Panamá</span>
@@ -211,7 +209,6 @@
           </div>
 
           <div class="flex flex-wrap items-center gap-4 pt-2 text-xs sm:text-sm text-slate-300">
-            
             <div class="flex items-center gap-2 bg-slate-800/70 px-3.5 py-2 rounded-xl border border-slate-700">
               <i class="fa-solid fa-map-location-dot text-blue-400"></i>
               <span>Cartografía Histórica y Contemporánea Interactiva</span>
@@ -246,7 +243,7 @@
                 <p class="text-xs text-slate-400">Operación Causa Justa y actores clave (20 dic. 1989)</p>
               </div>
             </div>
-            </div>
+          </div>
 
           <!-- Bloque 2b -->
           <div onclick="goToSlide(6)" class="cursor-pointer group bg-slate-900/90 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-500/60 p-4 rounded-2xl transition flex items-center justify-between shadow-md">
@@ -257,7 +254,7 @@
                 <p class="text-xs text-slate-400">El Chorrillo, cifras, reacción internacional y fin del ejército</p>
               </div>
             </div>
-            </div>
+          </div>
 
           <!-- Bloque 3 -->
           <div onclick="goToSlide(8)" class="cursor-pointer group bg-slate-900/90 hover:bg-slate-800/90 border border-slate-800 hover:border-emerald-500/60 p-4 rounded-2xl transition flex items-center justify-between shadow-md">
@@ -268,7 +265,7 @@
                 <p class="text-xs text-slate-400">Reconstrucción, modelo de servicios, perfil ITSE y debate</p>
               </div>
             </div>
-           </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1016,7 +1013,6 @@
 
             <!-- LISTA 2: DESARROLLO CONTEMPORÁNEO -->
             <div id="panel-map3-modern" class="hidden flex-col gap-2">
-              
               <button onclick="flyMap3(9.0772, -79.3575, 13, 'tocumen')" class="text-left bg-slate-900 hover:bg-blue-950/50 border border-blue-800/60 hover:border-blue-400 rounded-xl p-2.5 transition">
                 <div class="flex justify-between items-center">
                   <span class="text-xs sm:text-sm font-bold text-blue-300">Aeropuerto Internacional de Tocumen</span>
@@ -1024,13 +1020,15 @@
                 </div>
                 <p class="text-xs text-slate-300 mt-0.5">Principal centro de conexiones aéreas de Latinoamérica y plataforma logística de pasajeros y carga.</p>
               </button>
-			  <button onclick="flyMap3(9.0714, -79.3834, 14, 'itse')" class="text-left bg-slate-900 hover:bg-indigo-950/50 border border-indigo-800/60 hover:border-indigo-400 rounded-xl p-2.5 transition">
+
+              <button onclick="flyMap3(9.0714, -79.3834, 14, 'itse')" class="text-left bg-slate-900 hover:bg-indigo-950/50 border border-indigo-800/60 hover:border-indigo-400 rounded-xl p-2.5 transition">
                 <div class="flex justify-between items-center">
                   <span class="text-xs sm:text-sm font-bold text-indigo-300">Campus ITSE</span>
                   <span class="text-[10px] px-2 py-0.5 rounded bg-indigo-950 text-indigo-200 border border-indigo-700">Educación Técnica</span>
                 </div>
                 <p class="text-xs text-slate-300 mt-0.5">Instituto Técnico Superior Especializado enfocado en talento técnico, innovación y tecnología.</p>
               </button>
+
               <button onclick="flyMap3(8.999, -79.582, 14, 'cds')" class="text-left bg-slate-900 hover:bg-emerald-950/40 border border-slate-800 hover:border-emerald-500 rounded-xl p-2.5 transition">
                 <div class="flex justify-between items-center">
                   <span class="text-xs sm:text-sm font-bold text-white">Ciudad del Saber</span>
@@ -1062,8 +1060,6 @@
                 </div>
                 <p class="text-xs text-slate-400 mt-0.5">Gran Terminal Nacional de Transporte, aeropuerto doméstico y polo comercial.</p>
               </button>
-
-
 
               <button onclick="flyMap3(9.15, -79.75, 10, 'puertos')" class="text-left bg-slate-900 hover:bg-emerald-950/40 border border-slate-800 hover:border-emerald-500 rounded-xl p-2.5 transition">
                 <div class="flex justify-between items-center">
@@ -1135,7 +1131,7 @@
             <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200">
               <li class="flex items-start gap-2.5">
                 <i class="fa-solid fa-triangle-exclamation text-amberAccent mt-1"></i>
-                <span><strong>Condena de la ONU y la OEA por violar la soberanía:</strong> Una acción militar contra un país soberano y el argumento de que un Estado no puede usar la fuerza contra otro para detener a un acusado..</span>
+                <span><strong>Condena de la ONU y la OEA por violar la soberanía:</strong> Una acción militar contra un país soberano y el argumento de que un Estado no puede usar la fuerza contra otro para detener a un acusado.</span>
               </li>
               <li class="flex items-start gap-2.5">
                 <i class="fa-solid fa-triangle-exclamation text-amberAccent mt-1"></i>
@@ -1158,13 +1154,13 @@
             <p class="leading-relaxed">
               Resolución 44/240 de la Asamblea General de la ONU, aprobada por 75 votos a favor, 20 en contra y 40 abstenciones, en la Biblioteca Digital de la ONU.
             </p>
-			<p class="leading-relaxed">
+            <p class="leading-relaxed">
               Alfredo Castillero Calvo, Celestino Andrés Araúz y Patricia Pizzurno (historiografía panameña) · Autoridad del Canal de Panamá (ACP) · Biblioteca Nacional Ernesto J. Castillero R. · Comisión 20 de Diciembre de 1989 · Informes de la CIDH y Resoluciones de la ONU y la OEA.
             </p>
-			<p class="leading-relaxed">
+            <p class="leading-relaxed">
               La Prensa, Los muertos de la invasión. Allí se explica que, treinta años después, todavía no se puede afirmar con certeza el número real de muertos.
             </p>
-		</div>
+          </div>
           <div class="shrink-0 text-right">
             <span class="inline-block px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 font-semibold">
               ITSE · Geografía e Historia de Panamá
@@ -1200,7 +1196,6 @@
     </div>
 
     <div id="script-transition-box" class="mt-6 pt-4 border-t border-slate-800">
-      
       <p id="script-transition-text" class="text-xs italic text-slate-300 bg-slate-900 p-3 rounded-xl border border-slate-800">
         —
       </p>
@@ -1239,21 +1234,21 @@
     </div>
   </footer>
 
-  <!-- LÓGICA DE PRESENTACIÓN, GUIONES, CRONÓMETRO Y MAPAS LEAFLET -->
+  <!-- LÓGICA DE PRESENTACIÓN, GUIONES Y MAPAS LEAFLET -->
   <script>
     // =========================================================================
-    // 1. DATOS DEL GUION POR DIAPOSITIVA (Basado estrictamente en el documento)
+    // 1. DATOS DEL GUION POR DIAPOSITIVA
     // =========================================================================
     const slideScripts = {
       1: {
         speaker: "Portada",
         paragraphs: [
-                            "Introduccion",
-		  "Tema 6 «La Invasión de 1989 y la Transición a la Democracia».", 
-		  "En diciembre de 1989, tras una profunda crisis política y económica bajo el régimen militar de Noriega, Estados Unidos invadió Panamá. De ese episodio nació la reconstrucción democrática, la abolición del ejército y el modelo de servicios que hoy sostiene al país. Veremos las causas, los hechos, el impacto humano y la relevancia actual de esta etapa, y al final los invitamos reflexionar.",
-          
+          "Introducción",
+          "Tema 6 «La Invasión de 1989 y la Transición a la Democracia».",
+          "En diciembre de 1989, tras una profunda crisis política y económica bajo el régimen militar de Noriega, Estados Unidos invadió Panamá. De ese episodio nació la reconstrucción democrática, la abolición del ejército y el modelo de servicios que hoy sostiene al país. Veremos las causas, los hechos, el impacto humano y la relevancia actual de esta etapa, y al final los invitamos a reflexionar."
         ],
-       },
+        transition: "Iniciamos el recorrido con el contexto histórico de 1968 a 1989."
+      },
       2: {
         speaker: "Bloque 1 · Castillo, R. (4 min) – Contexto Histórico",
         paragraphs: [
@@ -1334,12 +1329,11 @@
         paragraphs: [
           "• La invasión del 20 de diciembre de 1989 fue el desenlace de una crisis larga: régimen militar, fraude electoral, sanciones económicas y ruptura con Estados Unidos.",
           "• Sus costos humanos y urbanos fueron graves, sobre todo en El Chorrillo, y las cifras de víctimas siguen sin cerrarse; la intervención aún divide opiniones.",
-		  "• La transición restableció las elecciones y el control civil, y abolió el ejército (disuelto en 1990 y prohibido en la reforma constitucional de 1994).",
+          "• La transición restableció las elecciones y el control civil, y abolió el ejército (disuelto en 1990 y prohibido en la reforma constitucional de 1994).",
           "• Sin fuerzas armadas, Panamá consolidó un modelo abierto de servicios: Canal, logística, finanzas y turismo, con el hub de Tocumen como ejemplo.",
-		  "• Ese modelo ofrece ventajas (estabilidad, menor gasto militar) y exige atender desafíos de seguridad como el crimen transnacional y las amenazas cibernéticas, un campo donde los egresados del ITSE pueden aportar.",
-		  "“En síntesis, Panamá superó una de las etapas más difíciles de su historia y hoy construye su futuro sobre la democracia, la apertura económica y el comercio internacional."
+          "• Ese modelo ofrece ventajas (estabilidad, menor gasto militar) y exige atender desafíos de seguridad como el crimen transnacional y las amenazas cibernéticas, un campo donde los egresados del ITSE pueden aportar.",
+          "“En síntesis, Panamá superó una de las etapas más difíciles de su historia y hoy construye su futuro sobre la democracia, la apertura económica y el comercio internacional.”"
         ],
-		
         transition: "« MUCHAS GRACIAS »"
       }
     };
@@ -1507,75 +1501,11 @@
       bodyEl.innerHTML = data.paragraphs
         .map(p => `<p class="bg-slate-900/80 border border-slate-800/80 p-3.5 rounded-xl">${p}</p>`)
         .join('');
-      document.getElementById('script-transition-text').textContent = data.transition;
+      document.getElementById('script-transition-text').textContent = data.transition || '—';
     }
 
     // =========================================================================
-    // 4. CRONÓMETRO INTEGRADO POR BLOQUES (4 + 5 + 4 + 5 = 18 MIN)
-    // =========================================================================
-    let timerSeconds = 240; // Inicia en 4 min (Bloque 1)
-    let initialSeconds = 240;
-    let timerInterval = null;
-    let timerRunning = false;
-
-    function formatTime(sec) {
-      const mins = Math.floor(Math.abs(sec) / 60);
-      const rem = Math.abs(sec) % 60;
-      const prefix = sec < 0 ? '-' : '';
-      return `${prefix}${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
-    }
-
-    function updateTimerUI() {
-      const display = document.getElementById('timer-display');
-      if (!display) return;
-      display.textContent = formatTime(timerSeconds);
-      if (timerSeconds <= 30 && timerSeconds > 0) {
-        display.className = 'font-mono text-sm font-bold text-amber-400 animate-pulse';
-      } else if (timerSeconds <= 0) {
-        display.className = 'font-mono text-sm font-bold text-red-400';
-      } else {
-        display.className = 'font-mono text-sm font-bold text-white';
-      }
-    }
-
-    function setBlockTimer(minutes, label) {
-      pauseTimer();
-      initialSeconds = minutes * 60;
-      timerSeconds = initialSeconds;
-      const labelEl = document.getElementById('timer-label');
-      if (labelEl) labelEl.textContent = `${label} (${minutes}m)`;
-      updateTimerUI();
-    }
-
-    function toggleTimer() {
-      if (timerRunning) {
-        pauseTimer();
-      } else {
-        timerRunning = true;
-        const iconEl = document.getElementById('timer-icon');
-        if (iconEl) iconEl.className = 'fa-solid fa-pause';
-        timerInterval = setInterval(() => {
-          timerSeconds--;
-          updateTimerUI();
-        }, 1000);
-      }
-    }
-
-    function pauseTimer() {
-      timerRunning = false;
-      clearInterval(timerInterval);
-      const iconEl = document.getElementById('timer-icon');
-      if (iconEl) iconEl.className = 'fa-solid fa-play';
-    }
-
-    function resetTimer() {
-      pauseTimer();
-      timerSeconds = initialSeconds;
-      updateTimerUI();
-    }
-
-    // =========================================================================
-    // 5. MAPAS INTERACTIVOS CON LEAFLET.JS
+    // 4. MAPAS INTERACTIVOS CON LEAFLET.JS
     // =========================================================================
     function createBadgeIcon(colorHex, iconClass) {
       return L.divIcon({
@@ -1594,9 +1524,9 @@
       map1 = L.map('map-historical').setView([9.12, -79.72], 10);
 
       L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
-  attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  maxZoom: 17
-}).addTo(map1);
+        attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        maxZoom: 17
+      }).addTo(map1);
 
       const canalZoneCoords = [
         [8.895, -79.515],
@@ -1652,9 +1582,9 @@
       map2 = L.map('map-operations').setView([8.90, -79.75], 9);
 
       L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
-  attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  maxZoom: 17
-}).addTo(map2);
+        attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        maxZoom: 17
+      }).addTo(map2);
 
       const pulseIcon = L.divIcon({
         className: 'custom-pulse-wrapper',
@@ -1722,9 +1652,9 @@
       map3 = L.map('map-contemporary').setView([9.04, -79.62], 10);
 
       L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
-  attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  maxZoom: 17
-}).addTo(map3);
+        attribution: '&copy; <a href="https://opentopomap.org">OpenTopoMap</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        maxZoom: 17
+      }).addTo(map3);
 
       modernLayerGroup = L.layerGroup();
       legacyBasesLayerGroup = L.layerGroup();
@@ -1733,6 +1663,7 @@
       const hubIcon = createBadgeIcon('#1E40AF', 'fa-solid fa-plane-departure');
       const canalIcon = createBadgeIcon('#0284C7', 'fa-solid fa-ship');
       const legacyIcon = createBadgeIcon('#B91C1C', 'fa-solid fa-clock-rotate-left');
+      const eduIcon = createBadgeIcon('#4F46E5', 'fa-solid fa-graduation-cap');
 
       markers3.cds = L.marker([8.999, -79.582], { icon: greenIcon }).addTo(modernLayerGroup)
         .bindPopup(`<strong>Ciudad del Saber (Antiguo Fuerte Clayton)</strong><br><span class="text-xs text-slate-300">Parque científico, tecnológico, universitario y sede regional de organismos internacionales.</span>`);
@@ -1746,12 +1677,10 @@
       markers3.albrook = L.marker([8.973, -79.551], { icon: greenIcon }).addTo(modernLayerGroup)
         .bindPopup(`<strong>Albrook (Antigua Base Aérea Albrook)</strong><br><span class="text-xs text-slate-300">Gran Terminal Nacional de Transporte, aeropuerto Marcos A. Gelabert y centro comercial.</span>`);
 
-      const eduIcon = createBadgeIcon('#4F46E5', 'fa-solid fa-graduation-cap');
-
-      markers3.itse = L.marker([9.0772, -79.3575], { icon: hubIcon }).addTo(modernLayerGroup)
+      markers3.tocumen = L.marker([9.0772, -79.3575], { icon: hubIcon }).addTo(modernLayerGroup)
         .bindPopup(`<strong>Aeropuerto Internacional de Tocumen (PTY)</strong><br><span class="text-xs text-slate-300">Hub de las Américas y principal nodo de conectividad aérea de pasajeros y carga en Latinoamérica.</span>`);
 
-      markers3.tocumen = L.marker([9.0714, -79.3834], { icon: eduIcon }).addTo(modernLayerGroup)
+      markers3.itse = L.marker([9.0714, -79.3834], { icon: eduIcon }).addTo(modernLayerGroup)
         .bindPopup(`<strong>Campus ITSE</strong><br><span class="text-xs text-slate-300">Instituto Técnico Superior Especializado, polo de formación técnica superior y capital humano para la economía moderna.</span>`);
 
       markers3.puertos = L.marker([8.952, -79.566], { icon: canalIcon }).addTo(modernLayerGroup)
